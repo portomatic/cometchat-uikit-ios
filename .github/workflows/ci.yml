@@ -11,12 +11,12 @@ on:
   push:
     branches: [ v5 ]
   pull_request:
-    branches: [ v5 ]
+    branches: ["v5", "macarm-base"]
 
 jobs:
   build:
     name: Resolve, verify checksum, build samples
-    runs-on: macos-15
+    runs-on: t5aws-xcode27
     steps:
       - uses: actions/checkout@v4
 
