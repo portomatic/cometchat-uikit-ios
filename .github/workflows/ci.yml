@@ -8,6 +8,7 @@ name: CI
 # scripts/public-repo/ci.yml in the private repo — do not edit it here.
 
 on:
+  workflow_dispatch: {}
   push:
     branches: [ v5 ]
   pull_request:
@@ -16,7 +17,7 @@ on:
 jobs:
   build:
     name: Resolve, verify checksum, build samples
-    runs-on: macos-15
+    runs-on: "t5host-8c6a9c4be5d1e5a27915-0"
     steps:
       - uses: actions/checkout@v4
 
